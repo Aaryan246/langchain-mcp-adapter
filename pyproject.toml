@@ -1,0 +1,21 @@
+[project]
+name = "langchain-mcp-adapter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aaryan Rastogi", email = "aaryan24602@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-ollama>=1.2.0",
+    "langgraph>=1.2.24",
+]
+
+[project.scripts]
+langchain-mcp-adapter = "langchain_mcp_adapter:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
